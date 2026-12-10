@@ -1,28 +1,28 @@
 class Tx < Formula
   desc "Search Claude Code session transcripts"
   homepage "https://github.com/chad-loder/tx-rs"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/chad-loder/tx-rs/releases/download/v0.1.1/tx-v0.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "aad3281c20be061347c065f212c690589704912b82ea4931bcdf56778b482a47"
+      url "https://github.com/chad-loder/tx-rs/releases/download/v0.1.2/tx-v0.1.2-aarch64-apple-darwin.tar.gz"
+      sha256 "ae29dc42b7ee9feee7a8d21f4224483d4bfec054bf658f5bb7e28dc3ce45701c"
     end
     on_intel do
-      url "https://github.com/chad-loder/tx-rs/releases/download/v0.1.1/tx-v0.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "c3a55cbc823a6ef0639d3d94123dbf61060f9be56e7fe7760f45a8ab891a3bcd"
+      url "https://github.com/chad-loder/tx-rs/releases/download/v0.1.2/tx-v0.1.2-x86_64-apple-darwin.tar.gz"
+      sha256 "e784c2913acb0a90bf4bb37b885571273cd950e7d4f190617a13ded3f3b51a7e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/chad-loder/tx-rs/releases/download/v0.1.1/tx-v0.1.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "ef740d8484009640f600a18043ba9c8a4992c6e8d2c97e069a1e429b612f6210"
+      url "https://github.com/chad-loder/tx-rs/releases/download/v0.1.2/tx-v0.1.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "f32afdf10645710a169614eec75a46502ff58f5f2218d8e29e3a9a71e9693c82"
     end
     on_intel do
-      url "https://github.com/chad-loder/tx-rs/releases/download/v0.1.1/tx-v0.1.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b8ea8c6f5560f095ff27401b21f5f134b7798755dd8f9c37eddfb9ad4f3bc5cb"
+      url "https://github.com/chad-loder/tx-rs/releases/download/v0.1.2/tx-v0.1.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8bdc1445a159504cc3ccaf7a880190efce0e6e9c1fa9c9590eab83ae01bcd06f"
     end
   end
 
